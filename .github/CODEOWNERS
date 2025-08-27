@@ -1,0 +1,5 @@
+
+*                    @your-org/engineering-team
+/backend/            @your-org/backend-team
+/admin-dashboard/    @your-org/web-team
+/mobile-app/         @your-org/mobile-team

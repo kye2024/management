@@ -1,0 +1,5 @@
+
+type User { id: ID!, email: String!, role: String! }
+type WorkoutPlan { id: ID!, name: String!, exercises: [String!]! }
+type Query { me: User, workoutPlans: [WorkoutPlan!]! }
+type Mutation { createWorkoutPlan(name: String!, exercises: [String!]!): WorkoutPlan! }

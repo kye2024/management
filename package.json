@@ -1,0 +1,27 @@
+{
+  "name": "gym-management-monorepo",
+  "private": true,
+  "scripts": {
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.4",
+    "lint-staged": "^15.2.2",
+    "@commitlint/cli": "^19.3.0",
+    "@commitlint/config-conventional": "^19.2.2",
+    "prettier": "^3.2.5"
+  },
+  "lint-staged": {
+    "admin-dashboard/**/*.{js,jsx,ts,tsx,md,css,json}": [
+      "prettier --write",
+      "cd admin-dashboard && eslint --fix"
+    ],
+    "mobile-app/**/*.{js,jsx,ts,tsx,md,css,json}": [
+      "prettier --write",
+      "cd mobile-app && eslint --fix"
+    ],
+    "*.{yml,yaml,graphql}": [
+      "prettier --write"
+    ]
+  }
+}
